@@ -25,6 +25,6 @@ I study Internet of Things and Robotics Engineering at the University of Frontie
 
 ## Tools and languages
 
-C, C++, Python, Dart (Flutter), Bash. ESP32, Raspberry Pi 4, Arduino. Ultralytics YOLO.
+C, C++, Python, Dart (Flutter), Bash. ESP32, Raspberry Pi 4, Arduino. Ultralytics YOLO, LIME. Coppeliasim edu, ROS 2. 
 
 </div>
