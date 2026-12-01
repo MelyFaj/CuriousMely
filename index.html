@@ -1,0 +1,41 @@
+---
+layout: default
+title: Home
+---
+<section class="hero">
+  <h1>{{ site.title }}</h1>
+  <p class="lead">Final-year Internet of Things and Robotics Engineering student in Bangladesh. I learn security by breaking practice targets, then write down what the target taught me.</p>
+  <p class="lead sub">Current interests: web and Linux security, authentication for embedded devices, and explainable AI.</p>
+</section>
+
+<section class="wrap">
+  <h2>Latest posts</h2>
+  <ul class="entries">
+  {% for post in site.posts limit:5 %}
+    <li>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+      <div>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        
+      </div>
+    </li>
+  {% endfor %}
+  </ul>
+  <p><a href="{{ '/posts/' | relative_url }}">All posts, one page per level</a></p>
+</section>
+
+<section class="wrap">
+  <h2>Competition record</h2>
+  <p>Cyber Quests is a seasonal challenge run by US Cyber Challenge. Placings are on the international scoreboard.</p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Season</th><th>Score</th><th>Rank</th></tr></thead>
+    <tbody>
+      <tr><td>Fall 2026</td><td>96.55</td><td>5th</td></tr>
+      <tr><td>Spring 2026</td><td>65.50</td><td>41st</td></tr>
+      <tr><td>Winter 2025</td><td>92.00</td><td>17th</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>I have also finished every OverTheWire Bandit level and I am working through Natas.</p>
+</section>

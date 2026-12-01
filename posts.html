@@ -1,0 +1,16 @@
+---
+layout: default
+title: All Posts
+permalink: /posts/
+---
+<section class="wrap">
+  <h1>All Posts</h1>
+  <ul class="entries">
+  {% for post in site.posts %}
+    <li>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }} | {{ post.content | number_of_words | divided_by: 180 | plus: 1 }}min</time>
+      <div><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.categories.size > 0 %}<p>{{ post.categories | join: " / " }}</p>{% endif %}</div>
+    </li>
+  {% endfor %}
+  </ul>
+</section>

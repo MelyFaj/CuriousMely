@@ -1,0 +1,17 @@
+# ---- Edit these first ----
+title: Mehrin Farzana
+tagline: CTF writeups and security notes
+description: Notes on CTFs, Linux, web security and embedded security, by Mehrin Farzana.
+url: "https://melyfaj.github.io"   # your GitHub Pages address
+baseurl: "/CuriousMely"                  # repo name, because this is a project site
+author: Mehrin Farzana
+email: mehrin0001@std.uftb.ac.bd         # student address may expire after graduation
+github: MelyFaj
+linkedin: mehrin-farzana
+# --------------------------
+markdown: kramdown
+permalink: /posts/:categories/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+exclude: [README.md, .gitignore]

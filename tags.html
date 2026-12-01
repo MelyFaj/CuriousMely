@@ -1,0 +1,18 @@
+---
+layout: default
+title: Tags
+permalink: /tags/
+---
+<section class="wrap">
+  <h1>Tags</h1>
+  <p class="chips">{% assign names = site.tags | sort %}{% for t in names %}<a href="#{{ t[0] }}">{{ t[0] }} ({{ t[1].size }})</a>{% endfor %}</p>
+  {% for t in names %}
+  <h2 id="{{ t[0] }}">{{ t[0] }}</h2>
+  <ul class="entries">
+    {% assign ps = t[1] | sort: "date" %}
+    {% for post in ps %}
+    <li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time><div><a href="{{ post.url | relative_url }}">{{ post.title }}</a></div></li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+</section>
