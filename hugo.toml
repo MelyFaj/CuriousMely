@@ -1,6 +1,6 @@
 baseURL = 'https://example.org/'
 languageCode = 'en-us'
-title = 'My New Hugo Site'
+title = 'CuriousMely'
 theme = "PaperMod"
 [pagination]
   pagerSize = 5
@@ -12,9 +12,10 @@ theme = "PaperMod"
   mainSections = ["posts"]
 
   [params.homeInfoParams]
-    Title = "Mehrin Farzana"
+    Title = "Mely The Hedgehog"
     Content = """
 Final-year Internet of Things and Robotics Engineering student in Bangladesh. I learn security by breaking practice targets, then write down how I broke into them.
+I love that prickly mammal, a cool shield it got.
 
 Current interests: web and Linux security, authentication for embedded devices, explainable AI and, longitudinal multimodal datasets.
 
