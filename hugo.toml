@@ -10,35 +10,23 @@ theme = "PaperMod"
   ShowReadingTime = true
   ShowToc = true
   mainSections = ["posts"]
-
-  [params.homeInfoParams]
-    Title = "Mely The Hedgehog"
-    Content = """
-Final-year Internet of Things and Robotics Engineering student in Bangladesh. I learn security by breaking practice targets, then write down how I broke into them.
-I love that prickly mammal, a cool shield it got.
-
-Current interests: web and Linux security, authentication for embedded devices, explainable AI and, longitudinal multimodal datasets.
-
-### Competition record
-
-Cyber Quests is a seasonal challenge run by US Cyber Challenge. Placings are on the international scoreboard.
-
-| Season      | Score | Rank |
-| ----------- | ----- | ---- |
-| Fall 2026   | 96.55 | 5th  |
-| Spring 2026 | 65.50 | 41st |
-| Winter 2025 | 92.00 | 17th |
-"""
-
-  [[params.socialIcons]]
-    name = "github"
-    url = "https://github.com/MelyFaj"
-  [[params.socialIcons]]
-    name = "linkedin"
-    url = "https://www.linkedin.com/in/mehrin-farzana"
-  [[params.socialIcons]]
-    name = "email"
-    url = "mailto:mehrin0001@std.uftb.ac.bd"
-  [[params.socialIcons]]
-    name = "rss"
-    url = "index.xml"
+[[menu.main]]
+  identifier = "home"
+  name = "Home"
+  url = "/"
+  weight = 1
+[[menu.main]]
+  identifier = "posts"
+  name = "All Posts"
+  url = "/posts/"
+  weight = 2
+[[menu.main]]
+  identifier = "tags"
+  name = "Tags"
+  url = "/tags/"
+  weight = 3
+[[menu.main]]
+  identifier = "about"
+  name = "About"
+  url = "/about/"
+  weight = 4
