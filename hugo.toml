@@ -2,6 +2,7 @@ baseURL = 'https://example.org/'
 languageCode = 'en-us'
 title = 'CuriousMely'
 theme = "PaperMod"
+disableSpecial1stPost = true
 [pagination]
   pagerSize = 5
 
